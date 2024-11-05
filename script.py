@@ -8,3 +8,5 @@ version = "1.0"  # Script version
 chain_id = 1  # Mainnet chain ID
 
 analytics = {}  # Track usage stats
+
+plugins = []  # Plugin support
