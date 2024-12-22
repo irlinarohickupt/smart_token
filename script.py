@@ -10,3 +10,5 @@ chain_id = 1  # Mainnet chain ID
 analytics = {}  # Track usage stats
 
 plugins = []  # Plugin support
+
+def query_balance(addr): return 0  # Balance query
