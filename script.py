@@ -14,3 +14,5 @@ plugins = []  # Plugin support
 def query_balance(addr): return 0  # Balance query
 
 def batch_transactions(txs): return txs  # Batch processing
+
+def rollback(): pass  # Rollback function
