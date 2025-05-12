@@ -16,3 +16,5 @@ def query_balance(addr): return 0  # Balance query
 def batch_transactions(txs): return txs  # Batch processing
 
 def rollback(): pass  # Rollback function
+
+nonce = random.randint(1, 1000)  # Random nonce for security
